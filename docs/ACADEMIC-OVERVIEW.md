@@ -28,7 +28,10 @@ taken from its table of contents. Other editions paginate differently.
 
 ## 1. The book
 
-<img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="160">
+<table>
+<tr>
+<td width="190" valign="top"><img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="180"></td>
+<td valign="top">
 
 | Item | Details |
 |---|---|
@@ -38,6 +41,10 @@ taken from its table of contents. Other editions paginate differently.
 | ISBN | 978-93-6631-370-2 (paperback, 299 pages) |
 | Structure | 11 chapters, 3 appendices (operational cases, reference architecture and contracts, practitioner workbook), glossary, selected references and chapter bibliographies |
 | Companion | This repository, release `v1.0.1`, MIT licence, Python standard library only |
+
+</td>
+</tr>
+</table>
 
 **Author.** Narayana Rajasekhar Vemburaj works in site reliability, cloud engineering and
 distributed systems, with roles at Equifax, Amazon Web Services and Confluent. His research

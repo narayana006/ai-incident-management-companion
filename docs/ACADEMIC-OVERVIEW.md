@@ -30,18 +30,14 @@ taken from its table of contents. Other editions paginate differently.
 
 <table>
 <tr>
-<td width="190" valign="top"><img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="180"></td>
+<td valign="top"><img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="170"></td>
 <td valign="top">
-
-| Item | Details |
-|---|---|
-| Title | *AI-Driven Incident Management: The Complete Framework for Intelligent Detection, Autonomous Response, and Organizational Learning at Scale* |
-| Author | Narayana Rajasekhar Vemburaj (credited as Narayana R. Vemburaj on the title page) |
-| Publisher | SGSH Publications, first edition, 11 November 2026 |
-| ISBN | 978-93-6631-370-2 (paperback, 299 pages) |
-| Structure | 11 chapters, 3 appendices (operational cases, reference architecture and contracts, practitioner workbook), glossary, selected references and chapter bibliographies |
-| Companion | This repository, release `v1.0.1`, MIT licence, Python standard library only |
-
+<b>Title</b><br><i>AI-Driven Incident Management: The Complete Framework for Intelligent Detection, Autonomous Response, and Organizational Learning at Scale</i><br><br>
+<b>Author</b><br>Narayana Rajasekhar Vemburaj (credited as Narayana R. Vemburaj on the title page)<br><br>
+<b>Publisher</b><br>SGSH Publications, first edition, 11 November 2026<br><br>
+<b>ISBN</b><br>978-93-6631-370-2 (paperback, 299 pages)<br><br>
+<b>Structure</b><br>11 chapters, 3 appendices (operational cases, reference architecture and contracts, practitioner workbook), glossary, selected references and chapter bibliographies<br><br>
+<b>Companion</b><br>This repository, release <code>v1.0.1</code>, MIT licence, Python standard library only
 </td>
 </tr>
 </table>

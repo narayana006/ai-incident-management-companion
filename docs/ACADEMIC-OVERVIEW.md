@@ -91,23 +91,30 @@ answers a distinct question and records its own blind spots, so a responder can 
 ```mermaid
 flowchart TB
     subgraph F["Foundation"]
-      L1["1 Service topology"]; L2["2 Ownership and stewardship"]; L3["3 Dependencies"]
+      direction LR
+      L1["1 Service topology"] ~~~ L2["2 Ownership and stewardship"] ~~~ L3["3 Dependencies"]
     end
     subgraph D["Dynamic"]
-      L4["4 Change records"]; L5["5 Deployment history"]; L6["6 Configuration and policy drift"]
+      direction LR
+      L4["4 Change records"] ~~~ L5["5 Deployment history"] ~~~ L6["6 Configuration and policy drift"]
     end
     subgraph O["Observed"]
+      direction LR
       L7["7 Telemetry"]
     end
     subgraph LE["Learning"]
-      L8["8 Incident history"]; L9["9 Failure signatures"]; L10["10 Runbooks"]
+      direction LR
+      L8["8 Incident history"] ~~~ L9["9 Failure signatures"] ~~~ L10["10 Runbooks"]
     end
     subgraph EX["External"]
-      L11["11 Supplier advisories"]; L12["12 Threat and exposure intelligence"]
+      direction LR
+      L11["11 Supplier advisories"] ~~~ L12["12 Threat and exposure intelligence"]
     end
     subgraph H["Human and consequence"]
-      L13["13 Response roles and authority"]; L14["14 Service impact and consequence"]
+      direction LR
+      L13["13 Response roles and authority"] ~~~ L14["14 Service impact and consequence"]
     end
+    F ~~~ D ~~~ O ~~~ LE ~~~ EX ~~~ H
 ```
 
 | Family | Question it answers |

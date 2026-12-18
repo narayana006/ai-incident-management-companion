@@ -28,9 +28,9 @@ taken from its table of contents. Other editions paginate differently.
 
 ## 1. The book
 
-<img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="180" align="right">
+<img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="160">
 
-| | |
+| Item | Details |
 |---|---|
 | Title | *AI-Driven Incident Management: The Complete Framework for Intelligent Detection, Autonomous Response, and Organizational Learning at Scale* |
 | Author | Narayana Rajasekhar Vemburaj (credited as Narayana R. Vemburaj on the title page) |
@@ -46,8 +46,6 @@ interests are observability, operational resilience and accountable automation.
 **Disclosure.** The book states on p. iii that generative AI was used as a writing and research
 assistant. The author reviewed the content and remains responsible for the operational
 experience and engineering judgments it contains.
-
-<br clear="all">
 
 ## 2. Research problem and motivation
 

@@ -23,6 +23,22 @@ To cite the book or this code, use the **Cite this repository** button on GitHub
 
 <br clear="all">
 
+## For researchers and faculty
+
+The book proposes that AI should earn operational authority one action class at a time,
+through calibrated evidence, policy enforcement independent of the model, and accountable human
+oversight. Its main technical components are a fourteen-layer operational context architecture,
+evidence-gated authority states with finite-sample calibration, a deterministic blast-radius
+guard, approvals bound to an exact snapshot and rechecked at execution, a governed agent plane,
+a Late Arrival Protocol for mid-incident handoff, and verified recovery and learning loops.
+
+The integrated architecture is a proposed design; it has not run end to end in production. The
+code here reproduces the book's constructed examples and one bounded recorded observation.
+
+[docs/ACADEMIC-OVERVIEW.md](docs/ACADEMIC-OVERVIEW.md) summarizes each component with printed page
+references, separates proposed designs from constructed examples and recorded observations, and
+lists open research questions, teaching uses and questions for independent evaluation.
+
 No file under `fixtures/`, `generated/`, or `data/generated/` is production incident data.
 Every dataset, generated output, and figure carries an in-file label such as
 `illustrative_constructed` or `proposed_design`, and the chapter text says the same.

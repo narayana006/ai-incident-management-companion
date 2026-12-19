@@ -30,7 +30,7 @@ taken from its table of contents. Other editions paginate differently.
 
 <table>
 <tr>
-<td valign="top"><img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="170"></td>
+<td valign="top" width="240"><img src="images/book-cover-published.jpg" alt="Cover of AI-Driven Incident Management" width="230"></td>
 <td valign="top">
 <b>Title</b><br><i>AI-Driven Incident Management: The Complete Framework for Intelligent Detection, Autonomous Response, and Organizational Learning at Scale</i><br><br>
 <b>Author</b><br>Narayana Rajasekhar Vemburaj (credited as Narayana R. Vemburaj on the title page)<br><br>

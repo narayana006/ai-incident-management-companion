@@ -39,6 +39,11 @@ code here reproduces the book's constructed examples and one bounded recorded ob
 references, separates proposed designs from constructed examples and recorded observations, and
 lists open research questions, teaching uses and questions for independent evaluation.
 
+A related open-source tool, [RiskRoll Community](https://github.com/narayana006/riskroll-community),
+applies the same evidence-gated principle to manual Kubernetes Deployment rollback. Its
+[research overview](https://github.com/narayana006/riskroll-community/blob/main/docs/RESEARCH-OVERVIEW.md)
+describes the design and what has been tested.
+
 No file under `fixtures/`, `generated/`, or `data/generated/` is production incident data.
 Every dataset, generated output, and figure carries an in-file label such as
 `illustrative_constructed` or `proposed_design`, and the chapter text says the same.
